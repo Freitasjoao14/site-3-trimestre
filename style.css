@@ -1,0 +1,135 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #fff8dc;
+    color: #333;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #ffcc00;
+    padding: 20px;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    border-bottom: 5px solid #ff6600;
+    text-shadow: 2px 2px #cc9900;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fffbea;
+    border: 5px solid #ff6600;
+    border-radius: 15px;
+    box-shadow: 5px 5px 0 #cc9900;
+    position: relative;
+}
+
+/* Balões de fala */
+.balao {
+    position: relative;
+    background: #ffeb3b;
+    border: 3px solid #fbc02d;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 20px 0;
+    font-weight: bold;
+    font-size: 1.2rem;
+    max-width: 60%;
+    box-shadow: 3px 3px 0 #fbc02d;
+}
+
+.balao::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    width: 0;
+    height: 0;
+    border: 15px solid transparent;
+    border-top-color: #ffeb3b;
+    border-bottom: 0;
+    border-left: 0;
+    margin-left: -7.5px;
+    margin-bottom: -15px;
+}
+
+/* Navegação */
+nav {
+    margin-top: 20px;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 0 #cc3300;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background: #cc3300;
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+    background: #ffcc00;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9rem;
+    border-top: 5px solid #ff6600;
+    text-shadow: 1px 1px #cc9900;
+}
+
+/* Diferentes fundos para cada página */
+body.index {
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+}
+
+body.pagina1 {
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+}
+
+body.pagina2 {
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+body.pagina3 {
+    background: linear-gradient(135deg, #84fab0, #8fd3f4);
+}
+
+body.pagina4 {
+    background: linear-gradient(135deg, #fccb90, #d57eeb);
+}
+
+body.pagina5 {
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+}
+
+/* Imagens estilo gibi */
+.quadrinho-img {
+    max-width: 100%;
+    border: 5px solid #ff6600;
+    border-radius: 15px;
+    box-shadow: 5px 5px 0 #cc9900;
+    margin: 20px 0;
+}
